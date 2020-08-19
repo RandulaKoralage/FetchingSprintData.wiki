@@ -1,5 +1,3 @@
-# Introduction
-
 Scrum is a widely used Agile methodology. In scrum, full product divide into smaller backlog tasks. A particular set of tasks, which comply with the client's request (goal), is developed within an iteration. This iteration is called a sprint. Sprint duration can be 2 - 4 weeks. Most of the large scale software developers use progress tracking tools to monitor their progress. In scrum, these tools are very important to manage the product backlog and sprint backlog as well. JIRA is a very famous project tracking and management platform. This project is developed to access JRIA opensource progress management repository with REST APIs.
 
 ## JIRA Issues
